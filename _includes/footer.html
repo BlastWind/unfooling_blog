@@ -34,12 +34,12 @@
   </script>
 {%- endif -%}
 {%- if page.url == '/archive/' -%}
-  <script src="/assets/js/search.min.js"></script>
+  <script src="{{ '/assets/js/search.min.js' | relative_url }}"></script>
   <script>
     var sjs = SimpleJekyllSearch({
       searchInput: document.getElementById('search-input'),
       resultsContainer: document.getElementById('search-results'),
-      json: '/assets/search.json',
+      json: {{ '/assets/search.json' | relative_url | jsonify }},
     });
   </script>
 {%- endif -%}

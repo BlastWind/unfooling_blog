@@ -21,7 +21,7 @@ author:
 
 # URL settings
 url: "https://unfooling.com" # originally https://klise.now.sh
-baseurl: "unfooling.com"
+baseurl: ""
 permalink: /:title/
 google_analytics: # leave it blank if not wish
 fb_appid:
